@@ -1,0 +1,14 @@
+﻿.streamlit/secrets.toml
+google_service_account.json
+STREAMLIT_CLOUD_SECRETS_TO_COPY.toml
+LOCAL_STREAMLIT_CLOUD_SECRETS_DO_NOT_COMMIT.toml
+audit_cases.jsonl
+reviewer_assignments.csv
+audit_reviews.sqlite
+exports/
+__pycache__/
+*.pyc
+app_before*
+patch_*.py
+upload_*.py
+fix_*.py
